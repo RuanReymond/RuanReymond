@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=180&section=header&text=Ruan%20Reymond&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20de%20Web%20%7C%20Analista%20de%20Sistemas&descSize=18&descAlignY=60" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=180&section=header&text=Ruan%20Reymond&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Web/Software%20%7C%20Analista%20de%20Sistemas&descSize=18&descAlignY=60" alt="Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Ruan+%F0%9F%91%8B;Desenvolvedor+de+Software;Analista+de+Sistemas;Bora+codar+juntos%3F+%F0%9F%9A%80" alt="Typing SVG" />
 
@@ -12,7 +12,7 @@
 <tr>
 <td valign="middle">
 
-Sou **desenvolvedor de software e analista de sistemas**, de Manaus – AM 🌴.
+Sou **desenvolvedor de Web/Software e analista de sistemas**, de Manaus – AM 🌴.
 Gosto de criar soluções que resolvem problemas reais, do front-end ao hardware, sempre com bom humor e vontade de aprender.
 
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas
