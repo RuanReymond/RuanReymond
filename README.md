@@ -61,7 +61,7 @@ Gosto de criar soluções que resolvem problemas reais, do front-end ao hardware
 | ♻️ [**EletroLight (TCC)**](https://github.com/RuanReymond/Eletrolight-TCC) | Plataforma web do meu trabalho de conclusão de curso, voltada ao descarte consciente de lixo eletrônico. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
 | 🔎 [**Code Search**](https://github.com/RuanReymond/Code-Search) | Site de busca e consulta com catálogo de linguagens de programação. | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 | 🏠 [**HomeGuard**](https://github.com/RuanReymond/HomeGuardArduino-INOVATECH) | Sistema com Arduino que monitora temperatura, luminosidade, corrente e tensão, detectando falhas e anomalias. Projeto da Feira Inovatech. | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) |
-| 🤖 [**Central de Atendimento IA**]([https://github.com/RuanReymond/JobFinder-cursoJS-](https://github.com/RuanReymond/CentralDeAtendimentoIA)) | Sistema para classificação e triagem de ticket de atendimento usando IA | ![TypeScript](https://img.shields.io/badge/-TypeScript-blue?logo=typescript&logoColor=white) |
+| 🤖 [**Central de Atendimento IA**](https://github.com/RuanReymond/CentralDeAtendimentoIA) | Sistema para classificação e triagem de ticket de atendimento usando IA | ![TypeScript](https://img.shields.io/badge/-TypeScript-blue?logo=typescript&logoColor=white) |
 
 > 📂 Quer ver mais? Dá uma olhada em todos os meus [repositórios](https://github.com/RuanReymond?tab=repositories).
 
